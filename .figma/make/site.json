@@ -1,0 +1,10 @@
+{
+  "description": "A UX/UI designer portfolio showcasing selected projects, case studies, design expertise, and creative experiments to help recruiters and clients assess their work and get in touch.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
