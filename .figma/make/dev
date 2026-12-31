@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+exec pnpm run dev --port "$PORT" --hostname 0.0.0.0
